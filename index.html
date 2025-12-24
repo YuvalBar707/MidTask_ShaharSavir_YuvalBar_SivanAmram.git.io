@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+
+<!-- =========================================
+   ראש הדף - הגדרות מטא וקישורים
+   ========================================= -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>מוקדי השירות של מנורה מבטחים</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.rtl.min.css"
+    crossorigin="anonymous"
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/LogoNoBG.png">
+</head>
+
+<!-- =========================================
+   גוף הדף
+   ========================================= -->
+<body>
+
+  <!-- =========================================
+     תפריט ניווט עליון
+     ========================================= -->
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white py-3">
+    <div class="container">
+      <div class="d-flex align-items-center w-100 justify-content-between">
+
+        <!-- =========================================
+           לוגו וכותרת האתר
+           ========================================= -->
+        <div class="d-flex align-items-center me-4">
+          <img
+            src="assets/LogoNoBG.png"
+            alt="לוגו מנורה מבטחים"
+            class="img-fluid me-3"
+          >
+          <div class="navbar-title-subtitle">
+            <h1 class="h4 mb-0">מוקדי השירות של מנורה מבטחים</h1>
+            <p class="mb-0 text-muted small">מידע ושירותים ללקוחות</p>
+          </div>
+        </div>
+
+        <!-- =========================================
+           אזור ניווט - כפתור המבורגר ותפריט
+           ========================================= -->
+        <div class="d-flex align-items-center gap-4 flex-grow-1" style="direction: ltr;">
+          <!-- כפתור המבורגר לפתיחת/סגירת התפריט -->
+          <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mainNavbar"
+              aria-controls="mainNavbar"
+              aria-expanded="false"
+              aria-label="תפריט ניווט">
+              <span class="navbar-toggler-icon">
+                <span class="hamburger-icon">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </span>
+                <span class="close-icon">✕</span>
+              </span>
+            </button>
+          <div class="navbar-nav-wrapper position-relative">
+           
+
+            <!-- תפריט הניווט הנפתח/נסגר -->
+            <div class="collapse navbar-collapse" id="mainNavbar" style="direction: rtl;">
+              <ul class="navbar-nav mb-2 mb-lg-0 gap-lg-3" style="align-items: flex-start;">
+
+                <!-- קישור מוקדי שירות - גלילה לכרטיסיות -->
+                <li class="nav-item">
+                  <a class="nav-link" href="#services">מוקדי שירות</a>
+                </li>
+
+                <!-- קישור דברו אלינו -->
+                <li class="nav-item">
+                  <a class="nav-link" href="#" id="navContactLink">דברו אלינו</a>
+                </li>
+
+                <!-- קישור אודות -->
+                <li class="nav-item">
+                  <a class="nav-link" href="#" id="navAboutLink" data-bs-toggle="modal" data-bs-target="#aboutModal">אודות</a>
+                </li>
+
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================
+     תוכן ראשי
+     ========================================= -->
+  <main>
+
+    <!-- =========================================
+       אזור חיפוש מוקדי שירות
+       ========================================= -->
+    <section class="py-4 search-section">
+      <div class="container">
+        <div class="input-group">
+          <!-- שדה חיפוש -->
+          <label for="searchInput" class="visually-hidden">חיפוש מוקד שירות לפי שם</label>
+          <input
+            type="text"
+            id="searchInput"
+            class="form-control"
+            placeholder="חיפוש מוקד שירות לפי שם"
+            aria-label="חיפוש מוקד שירות לפי שם"
+          >
+          <!-- כפתור חיפוש -->
+          <button
+            type="button"
+            id="searchButton"
+            class="btn btn-brand"
+            aria-label="חיפוש">
+            חיפוש
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+       כרטיסי מוקדי השירות
+       ========================================= -->
+    <section id="services" class="py-5">
+      <div class="container">
+
+        <!-- קונטיינר לכרטיסי השירות -->
+        <div class="row g-4" id="cardsContainer">
+
+          <!-- פנסיה -->
+          <div class="col-12 col-md-6 col-lg-4 service-card" data-title="פנסיה">
+            <div class="card">
+              <img src="assets/Pension.jpg" alt="פנסיה" class="card-img-top">
+              <div class="card-body">
+                <h3 class="h5 card-title">פנסיה</h3>
+                <p class="card-text">
+                  מוקד המטפל בפעולות ותהליכים הקשורים לחיסכון הפנסיוני, כולל משיכת כספים,
+                  הלוואות, תביעות זקנה ונכות והפקת דוחות.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- גמל והשתלמות -->
+          <div class="col-12 col-md-6 col-lg-4 service-card" data-title="גמל והשתלמות">
+            <div class="card">
+              <img src="assets/ProvidentandStudySavings.jpg" alt="גמל והשתלמות" class="card-img-top">
+              <div class="card-body">
+                <h3 class="h5 card-title">גמל והשתלמות</h3>
+                <p class="card-text">
+                  מוקד לניהול קופות גמל וקרנות השתלמות, כולל משיכות כספים והלוואות.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- חיסכון וביטוח מנהלים -->
+          <div class="col-12 col-md-6 col-lg-4 service-card" data-title="חיסכון וביטוח מנהלים">
+            <div class="card">
+              <img src="assets/ManagersInsurance.jpg" alt="חיסכון וביטוח מנהלים" class="card-img-top">
+              <div class="card-body">
+                <h3 class="h5 card-title">חיסכון וביטוח מנהלים</h3>
+                <p class="card-text">
+                  מוקד לחיסכון ארוך טווח וביטוחי מנהלים, כולל סיום העסקה ופעולות נוספות.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ביטוח חיים -->
+          <div class="col-12 col-md-6 col-lg-4 service-card" data-title="ביטוח חיים ואובדן כושר עבודה">
+            <div class="card">
+              <img src="assets/LossofWorkCapacity.jpg" alt="ביטוח חיים ואובדן כושר עבודה" class="card-img-top">
+              <div class="card-body">
+                <h3 class="h5 card-title">ביטוח חיים ואובדן כושר עבודה</h3>
+                <p class="card-text">
+                  מוקד לפתיחת תביעות, טיפול בתביעות קיימות וביטול פוליסות.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- בריאות -->
+          <div class="col-12 col-md-6 col-lg-4 service-card" data-title="בריאות ותאונות אישיות">
+            <div class="card">
+              <img src="assets/HealthandPersonalAccidentsInsurance.jpg" alt="בריאות ותאונות אישיות" class="card-img-top">
+              <div class="card-body">
+                <h3 class="h5 card-title">בריאות ותאונות אישיות</h3>
+                <p class="card-text">
+                  מוקד להגשת תביעות וטיפול בביטוחי בריאות ותאונות אישיות.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- סיעודי -->
+          <div class="col-12 col-md-6 col-lg-4 service-card" data-title="ביטוח סיעודי">
+            <div class="card">
+              <img src="assets/LongTermCareInsurance.jpg" alt="ביטוח סיעודי" class="card-img-top">
+              <div class="card-body">
+                <h3 class="h5 card-title">ביטוח סיעודי</h3>
+                <p class="card-text">
+                  מוקד לטיפול בפוליסות סיעודיות פרטיות ובאמצעות קופות החולים.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- רכב -->
+          <div class="col-12 col-md-6 col-lg-4 service-card" data-title="רכב, דירה ועסקים">
+            <div class="card">
+              <img src="assets/HouseCarBusiness.png" alt="רכב, דירה ועסקים" class="card-img-top">
+              <div class="card-body">
+                <h3 class="h5 card-title">רכב, דירה ועסקים</h3>
+                <p class="card-text">
+                  מוקד לביטוחי רכב, דירה ועסקים, כולל תביעות ושינויים בפוליסה.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- הודעת "לא נמצאו תוצאות" - מוצגת כאשר החיפוש לא מצא התאמות -->
+        <div id="noResults">
+          לא נמצא מוקד שירות תואם לחיפוש
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================
+     תחתית הדף
+     ========================================= -->
+  <footer class="py-4 border-top bg-white">
+    <div class="container text-center text-muted">
+      מטלת אמצע קורס תכנות 3 - שנת הלימודים תשפ"ו
+    </div>
+  </footer>
+
+  <!-- =========================================
+     כפתור וטופס יצירת קשר צף
+     ========================================= -->
+  <!-- כפתור צף לפתיחת טופס יצירת קשר -->
+  <button
+    id="floatingContactBtn"
+    class="floating-contact-btn btn btn-brand"
+    aria-label="דברו אלינו">
+    דברו אלינו
+  </button>
+
+  <!-- טופס יצירת קשר צף -->
+  <div
+    id="floatingContactForm"
+    class="floating-contact-form">
+
+    <!-- כותרת הטופס עם כפתור סגירה -->
+    <div class="contact-header">
+      <span>דברו אלינו</span>
+      <button
+        id="closeContactForm"
+        type="button"
+        aria-label="סגירה">
+        ✕
+      </button>
+    </div>
+
+    <!-- טופס יצירת קשר -->
+    <form class="contact-form" id="contactForm" novalidate>
+      <!-- שדה שם מלא -->
+      <div class="form-group">
+        <label for="contactName">שם מלא <span class="required-asterisk">*</span></label>
+        <input type="text" class="form-control" id="contactName" placeholder="שם מלא" pattern="[א-תa-zA-Z\s'-]+" required>
+      </div>
+      <!-- שדה אימייל -->
+      <div class="form-group">
+        <label for="contactEmail">אימייל <span class="required-asterisk">*</span></label>
+        <input type="email" class="form-control" id="contactEmail" placeholder="אימייל" required>
+        <div class="invalid-feedback">
+          אנא הזן כתובת אימייל תקינה
+        </div>
+      </div>
+      <!-- שדה הודעה -->
+      <div class="form-group">
+        <label for="contactMessage">איך נוכל לעזור? <span class="required-asterisk">*</span></label>
+        <textarea class="form-control" id="contactMessage" placeholder="איך נוכל לעזור?" rows="4" required></textarea>
+      </div>
+      <!-- כפתור שליחה עם tooltip -->
+      <div id="submitBtnWrapper" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-trigger="hover focus">
+        <button type="submit" id="submitBtn" class="btn btn-primary" disabled>שליחה</button>
+      </div>
+      <!-- הודעת הנחיה גלויה לכפתור השליחה -->
+      <div id="submitBtnHelper" class="submit-helper-text" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+
+<!-- =========================================
+   מודל אודות הפרויקט
+   ========================================= -->
+<!-- About Modal -->
+<div class="modal fade" id="aboutModal" tabindex="-1" aria-labelledby="aboutModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="aboutModalLabel">אודות הפרויקט</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="סגירה"></button>
+      </div>
+      <div class="modal-body">
+        <p class="mb-3">
+          זהו פרויקט אמצע סמסטר בקורס <strong>תכנות 3</strong>.
+        </p>
+        <p class="mb-3">
+          הפרויקט פותח על ידי יובל בר, שחר סביר וסיון עמרם.
+        </p>
+        <p class="mb-3">
+          הפרויקט משלב את החומר שנלמד עד כה בסמסטר זה.
+        </p>
+        <p class="mb-0">
+          המשימה מתמקדת בבניית אתר רספונסיבי המתקשר עם מערכת ניהול למידה (LMS).
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-close-modal" data-bs-dismiss="modal">סגירה</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- =========================================
+     סקריפטים חיצוניים
+     ========================================= -->
+  <!-- SCORM API Wrapper -->
+  <script src="SCORM_API_wrapper.js"></script>
+  <!-- Bootstrap JS (להמבורגר) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>
